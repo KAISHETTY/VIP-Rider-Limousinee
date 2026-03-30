@@ -28,7 +28,7 @@ export default function Chatbot() {
           - Standard: Airport Transfers, Hourly Hire, Shuttle, Tours, Chauffeur Service, City-to-City Rides, Limo Service.
           - Business: Destination Management, Corporate Transportation, Meetings & Events, Production & Logistics.
 
-          Vegas Airport Round Trip Specials (Prices do not include taxes, fees, $6 airport fee, fuel surcharge, or gratuity):
+          Dallas, Texas Airport Round Trip Specials (Prices do not include taxes, fees, $6 airport fee, fuel surcharge, or gratuity):
           - BMW 5 Series Premium Sedan (Up to 3 pax): $132
           - Volvo S90 Luxury Sedan (Up to 3 pax): $132
           - Cadillac Escalade SUV (Up to 5 pax): $150

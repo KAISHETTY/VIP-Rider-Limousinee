@@ -5,7 +5,7 @@ const fleet = [
   {
     price: "132",
     name: "BMW 5 Series Premium Sedan",
-    title: "Premium Sedan Las Vegas Round Trip Special",
+    title: "Premium Sedan Dallas, Texas Round Trip Special",
     desc: "Our Premium Sedan offers a smooth and stylish round-trip airport transfer for up to 3 passengers — perfect for business travelers or couples. Includes iPad meet & greet and a comfortable return transfer.",
     pax: "Up to 3 passengers",
     image: "https://images.unsplash.com/photo-1555353540-64fd1b19584a?q=80&w=2070&auto=format&fit=crop"
@@ -13,26 +13,26 @@ const fleet = [
   {
     price: "132",
     name: "Volvo S90 Luxury Sedan",
-    title: "Luxury Sedan Las Vegas Round Trip Special",
+    title: "Luxury Sedan Dallas, Texas Round Trip Special",
     desc: "Our Luxury Sedan provides a premium round-trip airport transfer for up to 3 passengers — ideal for executives or couples. Includes iPad meet & greet, and return transfer.",
     pax: "Up to 3 passengers",
-    image: "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?q=80&w=1974&auto=format&fit=crop"
+    image: "https://i.imgur.com/vJEgMsy.jpg"
   },
   {
     price: "150",
     name: "Cadillac Escalade",
-    title: "Las Vegas SUV Round Trip Special",
+    title: "Dallas, Texas SUV Round Trip Special",
     desc: "Spacious and discreet, our SUV offers round-trip airport transfer for up to 5-6 passengers. Includes iPad meet & greet, return ride, and option for a quick supply stop before hotel arrival.",
     pax: "Up to 5 passengers",
-    image: "https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=2070&auto=format&fit=crop"
+    image: "https://i.imgur.com/2UolJKE.jpg"
   },
   {
     price: "160",
     name: "6-Passenger Stretch Limousine",
-    title: "Las Vegas Limo Round Trip Special",
-    desc: "Our Las Vegas Limo offers a stylish round-trip transfer for up to 6 passengers — perfect for VIPs, couples, or small groups. Includes meet & greet with iPad sign, and return pickup.",
+    title: "Dallas, Texas Limo Round Trip Special",
+    desc: "Our Dallas, Texas Limo offers a stylish round-trip transfer for up to 6 passengers — perfect for VIPs, couples, or small groups. Includes meet & greet with iPad sign, and return pickup.",
     pax: "Up to 6 passengers",
-    image: "https://images.unsplash.com/photo-1519671282429-b44660ead0a7?q=80&w=2070&auto=format&fit=crop"
+    image: "https://i.imgur.com/r61Kzoh.jpg"
   },
   {
     price: "220",
@@ -40,20 +40,20 @@ const fleet = [
     title: "10 Passenger Stretch",
     desc: "Indulge in refined comfort with our round-trip SUV limo, perfect for groups of up to 10 passengers. This newest addition to our fleet delivers the ultimate Cadillac experience, featuring ambient interior lighting, a personalized iPad meet & greet at the airport, and a dedicated chauffeur ready for optional stops en route to your hotel.",
     pax: "Up to 10 passengers",
-    image: "https://images.unsplash.com/photo-1562071707-72493d80a84a?q=80&w=2070&auto=format&fit=crop"
+    image: "https://i.imgur.com/2QkJVYl.jpg"
   },
   {
     price: "250",
     name: "10-Passenger Lincoln Navigator Limo",
-    title: "Stretch Navigator Las Vegas Round Trip Special",
+    title: "Stretch Navigator Dallas, Texas Round Trip Special",
     desc: "Ride together in style. Our Stretch Navigator offers round-trip airport transfers for groups up to 10. Includes iPad meet & greet, and optional stop before hotel arrival. Luxury and convenience in one ride.",
     pax: "Up to 10 passengers",
-    image: "https://images.unsplash.com/photo-1542282088-fe8426682b8f?q=80&w=1974&auto=format&fit=crop"
+    image: "https://i.imgur.com/1RCfOJu.jpg"
   },
   {
     price: "300",
     name: "24-Passenger Charter Bus",
-    title: "24 Passenger ADA Bus Las Vegas Round Trip Special",
+    title: "24 Passenger ADA Bus Dallas, Texas Round Trip Special",
     desc: "Accessible round-trip airport transfer for up to 24 guests, featuring ADA-compliant entry and seating. Ideal for inclusive group travel with comfort and ease.",
     pax: "Up to 24 passengers (including ADA-accessible capacity)",
     image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=2069&auto=format&fit=crop"
@@ -61,7 +61,7 @@ const fleet = [
   {
     price: "375",
     name: "31-Passenger Midsize Coach",
-    title: "31-Passenger Midsize Coach Las Vegas Round Trip Special",
+    title: "31-Passenger Midsize Coach Dallas, Texas Round Trip Special",
     desc: "Spacious and comfortable round-trip shuttle for up to 31 passengers — ideal for corporate events, group dinners, or airport transfers. Includes curbside pickup and uniformed driver.",
     pax: "Up to 31 passengers",
     image: "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?q=80&w=2071&auto=format&fit=crop"
@@ -99,7 +99,7 @@ export default function Fleet() {
             transition={{ delay: 0.3 }}
             className="text-gray-600 text-lg font-light leading-relaxed"
           >
-            Meticulously maintained vehicles offering the ultimate in comfort, safety, and style for your Las Vegas journey.
+            Meticulously maintained vehicles offering the ultimate in comfort, safety, and style for your Dallas, Texas journey.
           </motion.p>
         </div>
 
@@ -166,7 +166,7 @@ export default function Fleet() {
                 <h3 className="text-2xl font-serif text-gray-900">Service Details</h3>
               </div>
               <p className="text-gray-600 font-light text-sm leading-relaxed mb-6">
-                Las Vegas airport limo specials offer premium arrival and departure transfers. Our limo deals include VIP service and exclusive amenities.
+                Dallas, Texas airport limo specials offer premium arrival and departure transfers. Our limo deals include VIP service and exclusive amenities.
               </p>
               <p className="text-gray-600 font-light text-sm leading-relaxed">
                 Rates are all-inclusive of airport fees and fuel surcharge. Gratuity is at the passenger's discretion.
@@ -176,7 +176,7 @@ export default function Fleet() {
             <div>
               <h3 className="text-2xl font-serif text-gray-900 mb-8">Arrival & Departure</h3>
               <p className="text-gray-600 font-light text-sm leading-relaxed mb-6">
-                Our private Las Vegas limo service includes a chauffeur greeting you inside the airport with an iPad displaying your name or company logo. For return or hourly point-to-point service, a driver will pick you up at your hotel's front drive.
+                Our private Dallas, Texas limo service includes a chauffeur greeting you inside the airport with an iPad displaying your name or company logo. For return or hourly point-to-point service, a driver will pick you up at your hotel's front drive.
               </p>
               <p className="text-gray-600 font-light text-sm leading-relaxed">
                 If you cannot contact your chauffeur, please visit a Limousine Booth for assistance. Charges begin at your flight's arrival time.

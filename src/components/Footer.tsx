@@ -13,7 +13,7 @@ export default function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-xl font-bold tracking-wider text-gray-900 uppercase leading-none">VIP Rider Limousine Service</span>
-                <span className="text-[9px] tracking-[0.2em] text-gray-500 uppercase leading-none mt-1">Las Vegas</span>
+                <span className="text-[9px] tracking-[0.2em] text-gray-500 uppercase leading-none mt-1">Dallas, Texas</span>
               </div>
             </a>
             <p className="text-gray-600 font-light text-sm leading-relaxed mb-6">
@@ -52,7 +52,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-gray-600">
                 <MapPin size={18} className="text-gold-500 shrink-0 mt-1" />
-                <span className="text-sm font-light leading-relaxed">Las Vegas, NV</span>
+                <span className="text-sm font-light leading-relaxed">Dallas, TX</span>
               </li>
               <li className="flex items-center gap-3 text-gray-600">
                 <Phone size={18} className="text-gold-500 shrink-0" />

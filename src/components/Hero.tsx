@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/85 z-10" />
         {/* Relevant luxury limo image */}
         <img
-          src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?q=80&w=2070&auto=format&fit=crop"
+          src="https://i.imgur.com/HHuOZCy.jpg"
           alt="VIP Rider Limousine Service"
           className="w-full h-full object-cover scale-105"
           referrerPolicy="no-referrer"

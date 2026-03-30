@@ -315,7 +315,7 @@ export default function BookingForm() {
                 <div className="hidden lg:block relative rounded-sm overflow-hidden border border-gray-200 bg-gray-100 min-h-[500px]">
                   {(pickupLoc || dropoffLoc) ? (
                     <MapContainer 
-                      center={[36.1699, -115.1398]} // Default to Las Vegas, NV
+                      center={[32.7767, -96.7970]} // Default to Dallas, TX
                       zoom={11} 
                       scrollWheelZoom={false}
                       className="w-full h-full absolute inset-0 z-0"

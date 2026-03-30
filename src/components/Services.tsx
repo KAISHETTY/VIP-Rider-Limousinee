@@ -55,7 +55,7 @@ export default function Services() {
             transition={{ delay: 0.3 }}
             className="text-gray-600 max-w-2xl mx-auto text-lg font-light leading-relaxed"
           >
-            Since 1970, VIP Rider Limousine Service has been the trusted provider of ground transportation in Las Vegas. We offer scalable solutions built on decades of experience.
+            VIP Rider Limousine Service is the trusted provider of premium ground transportation in Dallas, Texas and surrounding areas. We offer scalable solutions built on decades of experience.
           </motion.p>
         </div>
 
